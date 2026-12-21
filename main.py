@@ -1,0 +1,5 @@
+print("Assalamu'alaikum!")
+print("Nama saya Muhammad Fadhlan.")
+print("Saya sedang belajar Python.")
+print("Praktikum Dasar Pemrograman.")
+print("Belajar Python itu menyenangkan!")  
